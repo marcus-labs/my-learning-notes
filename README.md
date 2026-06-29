@@ -1,14 +1,17 @@
-# My Learning Notes
+# my-learning-notes
 
-Welcome! This repository is dedicated to tracking my personal developer journey and saving quick tech snippets.
+A personal sandbox for tracking my self-learning progress in computer graphics and fundamental mathematics. 
 
-## 🚀 Current Learning Path
-- [ ] Computer Graphics basics (WebGL / Three.js)
-- [ ] College Mathematics & Numerical Computing review (Matrices, Floats)
-- [ ] Advanced Git & Workflow practices
+## 📘 Overview
+This repository contains code snippets, lecture notes, and minor implementations as I dive into the worlds of rendering and numerical computing.
 
-## 🛠️ Tech Stack I'm Tinkering With
-- **Graphics**: WebGL / Minimal 3D Renderer
-- **Math & Algorithms**: Numerical computation, precision handling (Float points/FP32), Matrix operations
-- **Languages**: Python / C++ basics
-- 
+## 🛠️ Focus Areas
+- **Numerical Computing**: Exploring floating-point arithmetic, precision management, and matrix operations.
+- **Computer Graphics**: Learning basic rendering pipeline, vector mathematics, and WebGL concepts.
+- **Algorithms**: Daily practice and general problem-solving.
+
+## 📝 Roadmap
+- [x] Set up basic repository structure
+- [ ] Implement a minimal floating-point demonstration/utility
+- [ ] Review linear algebra for graphics
+- [ ] Explore open-source rendering techniques
